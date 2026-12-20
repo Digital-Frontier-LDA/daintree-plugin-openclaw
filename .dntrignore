@@ -1,0 +1,6 @@
+# Authoring evidence and the inert launch fixture are not part of the
+# distributable package. The package is the manifest, the README and the
+# agent icon.
+EVIDENCE.md
+fixtures/
+fixtures/**
