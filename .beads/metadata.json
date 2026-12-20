@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "daintree_plugin_openclaw",
+  "project_id": "3643c0b0-8812-4b42-bd72-f5f1d15d8da3"
+}
